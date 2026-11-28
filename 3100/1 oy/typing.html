@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f1f0eb">
+  <title>Typing mashqi</title>
+  <link rel="stylesheet" href="typing.css">
+  <script src="typing.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="typing.html" aria-label="Typing mashqi bosh sahifasi">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <span>Harflab</span>
+      </a>
+      <span class="top-note">Yozish mashqi</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">Aniqlikdan boshlang</p>
+      <h1>Yozuv mashqi</h1>
+      <p class="intro-copy">Matnni tering. To‘g‘ri harflar yashil, xatolar qizil rangda ko‘rinadi.</p>
+    </section>
+
+    <section class="stats" aria-label="Mashq natijalari" aria-live="polite">
+      <div class="stat"><span class="stat-label">Vaqt</span><strong id="timer">30</strong></div>
+      <div class="stat"><span class="stat-label">Tezlik</span><strong><span id="wpm">0</span><small> so‘z/min</small></strong></div>
+      <div class="stat"><span class="stat-label">Aniqlik</span><strong><span id="accuracy">100</span><small>%</small></strong></div>
+      <div class="stat"><span class="stat-label">Xatolar</span><strong id="errors">0</strong></div>
+      <div class="stat best-stat"><span class="stat-label">Rekord</span><strong><span id="best">0</span><small> so‘z/min</small></strong></div>
+    </section>
+
+    <section class="practice-panel">
+      <div class="panel-top">
+        <div class="selectors">
+          <label class="select-field">
+            <span>Matn</span>
+            <select id="textChoice">
+              <option value="easy">Oson</option>
+              <option value="medium">O‘rtacha</option>
+              <option value="long">Uzunroq</option>
+            </select>
+          </label>
+          <label class="select-field">
+            <span>Vaqt</span>
+            <select id="duration">
+              <option value="30">30 soniya</option>
+              <option value="60">60 soniya</option>
+            </select>
+          </label>
+        </div>
+        <button id="restart" class="reset-button" type="button">Qayta boshlash</button>
+      </div>
+
+      <div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div>
+      <div id="sample" class="sample" aria-hidden="true"></div>
+
+      <label class="typing-label" for="typingInput">Yozishni shu yerda boshlang</label>
+      <textarea id="typingInput" rows="3" spellcheck="false" autocomplete="off"
+        autocapitalize="off" placeholder="Matnni shu yerga yozing…"
+        aria-describedby="hint"></textarea>
+      <p id="hint" class="hint">Taymer birinchi harfni yozganingizda boshlanadi.</p>
+      <p id="message" class="message" role="status">Boshlash uchun yozishni boshlang.</p>
+    </section>
+
+    <footer class="legend">
+      <span><i class="legend-dot correct-dot"></i>To‘g‘ri</span>
+      <span><i class="legend-dot wrong-dot"></i>Xato</span>
+      <span><i class="legend-dot current-dot"></i>Keyingi belgi</span>
+    </footer>
+  </main>
+</body>
+</html>
